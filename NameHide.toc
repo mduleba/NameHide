@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: NameHide
+## Notes: Automatically hides overhead names when nameplates are disabled.
+## Author: Papryk
+## Version: 1.1
+## SavedVariables: NameHideDB
+
+NameHide.lua
+
